@@ -1,0 +1,13 @@
+{
+    "validUser": {
+        "username": "standard_user",
+        "password": "secret_sauce"
+    },
+    "invalidUser": {
+        "username": "invaliduid",
+        "password": "invalidpwd"
+    },
+    "validation": {
+        "errorMessage": "Epic sadface: Username and password do not match any user in this service"       
+    }
+}

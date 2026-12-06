@@ -14,7 +14,7 @@ for(let [num1,count] of mapCount)
 {
     if(count > 1)
     {
-        console.log(num1,count);
+        console.log(num1+':'+count);
     }
     
 }

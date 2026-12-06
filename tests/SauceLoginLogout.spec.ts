@@ -6,7 +6,7 @@ test('verify login and logout', async ({ page }) => {
     try {
         await page.goto('https://www.saucedemo.com/');
         const sLogin = new LoginPage(page);
-        await sLogin.verifyLogin(loginData.invalidUser.username, loginData.invalidUser.password);
+        await sLogin.verifyLogin(loginData.validUser.username, loginData.validUser.password);
         await expect(page).toHaveTitle('Swag Labs');
         const productName = await page.locator('.title').textContent();
         console.log(productName);
